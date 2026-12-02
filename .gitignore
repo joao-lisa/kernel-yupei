@@ -1,0 +1,16 @@
+# Toolchain local (disponível via GitHub Releases)
+/yuri-clang/
+/yuri-clang.tar.zst*
+/.tmp_clang_dl/
+
+# Artefatos de compilação e empacotamento
+/build_output/
+/kernel/xiaomi/yupei/out/
+/AnyKernel3/Image
+/AnyKernel3/*.dtb
+/AnyKernel3/*.zip
+
+# Arquivos temporários de patch e logs
+*.orig
+*.rej
+*.log
